@@ -74,6 +74,7 @@ module secure_soc_top (
         .rst_n       (rst_n),
         .prng_en     (prng_en),
         .prng_we     (prng_we),
+        .cpu_addr    (cpu_data_addr),
         .cpu_wr_data (cpu_data_wdata),
         .prng_rd_data(prng_rdata),
         .keystream   (keystream)

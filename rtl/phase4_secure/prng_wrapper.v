@@ -12,10 +12,11 @@ module prng_wrapper (
     // Memory-mapped interface (for configuration, e.g. at 0x8000_0000)
     input  wire        prng_en,
     input  wire        prng_we,
+    input  wire [31:0] cpu_addr,
     input  wire [31:0] cpu_wr_data,
     output reg  [31:0] prng_rd_data,
     
-    // Keystream output (always active)
+    // Keystream output (address-indexed for read-back transparency)
     output wire [31:0] keystream
 );
 
@@ -52,9 +53,21 @@ module prng_wrapper (
         .decrypted_text()                  // Unused
     );
 
-    // To avoid stalling the pipeline to accumulate 32 bits (4 cycles),
-    // we duplicate the 8-bit keystream across the 32-bit word.
-    // (In a production chip, you would either use a 32-bit PRNG or stall the CPU for 4 cycles)
-    assign keystream = {z_out, z_out, z_out, z_out};
+    // Latch a session key from the Grain-128 PRNG after reset so that
+    // writes and subsequent reads to the same address use the same keystream.
+    reg [31:0] session_key;
+    reg        key_latched;
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            session_key <= 32'b0;
+            key_latched <= 1'b0;
+        end else if (!key_latched && (z_out != 8'b0)) begin
+            session_key <= {z_out, z_out, z_out, z_out};
+            key_latched <= 1'b1;
+        end
+    end
+
+    // Address-indexed keystream: every word address gets a unique, deterministic mask
+    assign keystream = session_key ^ {cpu_addr[15:0], cpu_addr[15:0]};
 
 endmodule

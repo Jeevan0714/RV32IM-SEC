@@ -254,3 +254,38 @@ bash openroad_gui.sh
 sudo apt install iverilog gtkwave verilator yosys \
                  gcc-riscv64-unknown-elf binutils-riscv64-unknown-elf
 ```
+
+
+---
+
+## 🧠 Quick Reference & Interview Notes
+
+### 1. Pipeline Hazards & Resolution (`rtl/phase2_pipeline/`)
+* **EX/MEM & MEM/WB Data Forwarding (`forwarding_unit.v`)**:
+  * Resolves Read-After-Write (RAW) hazards for ALU instructions with **0 stall cycles** by bypassing results from `EX/MEM` (1 stage ahead) or `MEM/WB` (2 stages ahead) directly into the EX-stage ALU muxes.
+* **Load-Use Hazard (`hazard_unit.v`)**:
+  * A `LW` instruction doesn't have RAM data until the end of **MEM**. If the next instruction needs that register in **EX**, `hazard_unit.v` **freezes `PC` + `IF/ID`** for 1 cycle and **inserts a `NOP` into `ID/EX`**, then forwards from `MEM/WB` on the next cycle.
+* **M-Extension Stalls (`riscv_pipeline.v`)**:
+  * `multiplier.v` (shift-and-add) and `divider.v` (restoring division) are **32-cycle iterative** units (small area, high clock speed). `stall_mext` freezes `PC`, `IF/ID`, and `ID/EX` until `mul_ready` or `div_ready` asserts.
+* **Control-Hazard Flushing**:
+  * Branches and jumps are resolved in **EX**. When taken (`take_branch | EX_jump`), `flush_branch` clears `IF/ID` and `ID/EX` to `NOP`s (2-cycle branch penalty) and redirects `PC`.
+
+### 2. RV32M Instructions
+* **`MUL`**: Multiply (lower 32 bits)
+* **`MULH` / `MULHSU` / `MULHU`**: Multiply High (upper 32 bits: Signed×Signed, Signed×Unsigned, Unsigned×Unsigned)
+* **`DIV` / `DIVU`**: Signed / Unsigned integer division
+* **`REM` / `REMU`**: Signed / Unsigned remainder
+
+### 3. Semi-Custom ASIC & PDK Notes (`synth/`)
+* **PDK (Process Design Kit)**: Foundry files for a specific node (**Nangate 45nm** here; **Sky130** for fab-ready open-source).
+  * **`.lib` (Liberty)**: Timing (delay/slew), setup/hold, and power tables (used by Yosys & OpenSTA).
+  * **`.lef`**: Tech LEF (metal stack, pitches, vias) + Cell LEF (abstract bounding box & pins) (used by OpenROAD).
+  * **PVT Corners**: **SS** (Slow-Slow, worst for **Setup**), **TT** (Typical), **FF** (Fast-Fast, worst for **Hold**).
+* **OpenROAD PnR (`synth/scripts/openroad_pnr.tcl`)**:
+  * Floorplan $\rightarrow$ IO Pins $\rightarrow$ PDN (VDD/VSS grid) $\rightarrow$ Global/Detailed Placement $\rightarrow$ Global Route $\rightarrow$ Detailed Route (TritonRoute).
+
+### 4. Verification Strategy
+1. **Golden ISA (`make spike_test`)**: `verification/spike/test_rv32im.s` compiled with `riscv64-unknown-elf-gcc` and run on **Spike** (`--log-commits`).
+2. **Self-Checking RTL (`iverilog` + `vvp`)**: `test_basic.s` and `test_rv32im_rtl.s` verify RV32I + RV32M on the Verilog core (`a0 == 1` = PASS).
+3. **Security Proof (`make sim_p4`)**: `tb_secure_soc.v` proves physical `data_mem` stores scrambled ciphertext while the CPU reads back plaintext via address-indexed Grain-128 keystreams.
+4. **Timing & Area (`make sta_45nm`)**: 100 MHz target (`10 ns` period), **+2.48 ns setup slack**, **0.022 mm²** total area.

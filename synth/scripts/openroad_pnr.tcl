@@ -81,6 +81,17 @@ puts "=== 7. Global Routing ==="
 set_global_routing_layer_adjustment metal1-metal10 0.5
 global_route -guide_file "$REPORT_DIR/${TOP_MODULE}.guide"
 
+# 12. Detailed Routing
+puts "=== 8. Detailed Routing ==="
+# Ensure any tie-high/tie-low nets (like u_div/one_) are not marked POWER/GROUND as regular nets
+set block [ord::get_db_block]
+foreach net [$block getNets] {
+    if { ([$net getSigType] == "POWER" || [$net getSigType] == "GROUND") && ![$net isSpecial] } {
+        $net setSigType "SIGNAL"
+    }
+}
+detailed_route -output_drc "$REPORT_DIR/${TOP_MODULE}_drc.rpt" -output_maze "$REPORT_DIR/${TOP_MODULE}_maze.log"
+
 write_def "$REPORT_DIR/${TOP_MODULE}_routed.def"
 
 puts "=== Physical Layout Generation Completed Successfully for $TOP_MODULE ==="

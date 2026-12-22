@@ -8,6 +8,7 @@
 
 module alu_control (
     input  wire [1:0] alu_op,     // From main control unit
+    input  wire       alu_src,    // 1 = I-type immediate (never SUB), 0 = R-type
     input  wire [2:0] funct3,     // From instruction [14:12]
     input  wire       funct7_5,   // From instruction [30] (bit 5 of funct7)
     output reg  [3:0] alu_ctrl    // To ALU
@@ -38,7 +39,7 @@ always @(*) begin
 
         2'b10: begin                   // R-type or I-type ALU
             case (funct3)
-                3'b000: alu_ctrl = (funct7_5) ? ALU_SUB : ALU_ADD; // ADD/SUB
+                3'b000: alu_ctrl = (!alu_src && funct7_5) ? ALU_SUB : ALU_ADD; // ADD/SUB (ADDI never SUBs)
                 3'b001: alu_ctrl = ALU_SLL;
                 3'b010: alu_ctrl = ALU_SLT;
                 3'b011: alu_ctrl = ALU_SLTU;

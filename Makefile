@@ -22,7 +22,9 @@ P1_TOP  = tb_riscv_single_cycle
 P1_OUT  = sim/phase1/sim_single_cycle
 
 # ── Phase 2: Pipeline ────────────────────────────────────────
-P2_SRCS = rtl/phase2_pipeline/core/riscv_pipeline.v          \
+P2_SRCS = rtl/phase3_mext/multiplier.v                       \
+           rtl/phase3_mext/divider.v                          \
+           rtl/phase2_pipeline/core/riscv_pipeline.v          \
            rtl/phase2_pipeline/core/pipe_reg_IF_ID.v          \
            rtl/phase2_pipeline/core/pipe_reg_ID_EX.v          \
            rtl/phase2_pipeline/core/pipe_reg_EX_MEM.v         \
@@ -124,7 +126,7 @@ wave_p1:
 sim_p2: hex
 	@echo "━━━ Compiling Phase 2: Pipelined Core ━━━"
 	@mkdir -p sim/phase2
-	$(SIM) -o $(P2_OUT) -g2012 $(P2_SRCS) -I rtl/phase1_single_cycle -I rtl/phase2_pipeline/core -I rtl/phase2_pipeline/hazard
+	$(SIM) -o $(P2_OUT) -g2012 $(P2_SRCS) -I rtl/phase1_single_cycle -I rtl/phase2_pipeline/core -I rtl/phase2_pipeline/hazard -I rtl/phase3_mext
 	@echo "━━━ Running simulation ━━━"
 	vvp $(P2_OUT)
 

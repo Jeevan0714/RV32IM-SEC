@@ -142,6 +142,7 @@ assign alu_B = alu_src ? imm_ext : rs2_data;
 
 alu_control u_aluctrl (
     .alu_op  (alu_op),
+    .alu_src (alu_src),
     .funct3  (funct3),
     .funct7_5(funct7[5]),
     .alu_ctrl(alu_ctrl)

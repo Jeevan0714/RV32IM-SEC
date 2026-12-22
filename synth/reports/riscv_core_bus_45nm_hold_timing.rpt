@@ -1,6 +1,8 @@
+Warning 168: sta_45nm.tcl line 1, unknown field delay.
+Warning 502: sta_45nm.tcl line 1, report_checks -endpoint_count is deprecated. Use -endpoint_path_count instead.
 Startpoint: rst_n (input port clocked by clk)
-Endpoint: _1963_ (removal check against rising-edge clock clk)
-Path Group: **async_default**
+Endpoint: _1835_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
 Path Type: min
 
      Cap     Slew    Delay     Time   Description
@@ -8,15 +10,15 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      1.500    1.500 ^ input external delay
-2147.158    0.000    0.000    1.500 ^ rst_n (in)
-            0.000    0.000    1.500 ^ _1963_/RN (DFFR_X1)
+1435.422    0.000    0.000    1.500 ^ rst_n (in)
+            0.000    0.000    1.500 ^ _1835_/RN (DFFR_X1)
                               1.500   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      0.100    0.100   clock uncertainty
                      0.000    0.100   clock reconvergence pessimism
-                              0.100 ^ _1963_/CK (DFFR_X1)
+                              0.100 ^ _1835_/CK (DFFR_X1)
                      0.181    0.281   library removal time
                               0.281   data required time
 ---------------------------------------------------------------------------
@@ -27,8 +29,8 @@ Path Type: min
 
 
 Startpoint: rst_n (input port clocked by clk)
-Endpoint: _1964_ (removal check against rising-edge clock clk)
-Path Group: **async_default**
+Endpoint: _1836_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
 Path Type: min
 
      Cap     Slew    Delay     Time   Description
@@ -36,15 +38,15 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      1.500    1.500 ^ input external delay
-2147.158    0.000    0.000    1.500 ^ rst_n (in)
-            0.000    0.000    1.500 ^ _1964_/RN (DFFR_X1)
+1435.422    0.000    0.000    1.500 ^ rst_n (in)
+            0.000    0.000    1.500 ^ _1836_/RN (DFFR_X1)
                               1.500   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      0.100    0.100   clock uncertainty
                      0.000    0.100   clock reconvergence pessimism
-                              0.100 ^ _1964_/CK (DFFR_X1)
+                              0.100 ^ _1836_/CK (DFFR_X1)
                      0.181    0.281   library removal time
                               0.281   data required time
 ---------------------------------------------------------------------------
@@ -55,8 +57,8 @@ Path Type: min
 
 
 Startpoint: rst_n (input port clocked by clk)
-Endpoint: _1965_ (removal check against rising-edge clock clk)
-Path Group: **async_default**
+Endpoint: _1837_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
 Path Type: min
 
      Cap     Slew    Delay     Time   Description
@@ -64,15 +66,15 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      1.500    1.500 ^ input external delay
-2147.158    0.000    0.000    1.500 ^ rst_n (in)
-            0.000    0.000    1.500 ^ _1965_/RN (DFFR_X1)
+1435.422    0.000    0.000    1.500 ^ rst_n (in)
+            0.000    0.000    1.500 ^ _1837_/RN (DFFR_X1)
                               1.500   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      0.100    0.100   clock uncertainty
                      0.000    0.100   clock reconvergence pessimism
-                              0.100 ^ _1965_/CK (DFFR_X1)
+                              0.100 ^ _1837_/CK (DFFR_X1)
                      0.181    0.281   library removal time
                               0.281   data required time
 ---------------------------------------------------------------------------
@@ -83,8 +85,8 @@ Path Type: min
 
 
 Startpoint: rst_n (input port clocked by clk)
-Endpoint: _1966_ (removal check against rising-edge clock clk)
-Path Group: **async_default**
+Endpoint: _1838_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
 Path Type: min
 
      Cap     Slew    Delay     Time   Description
@@ -92,15 +94,15 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      1.500    1.500 ^ input external delay
-2147.158    0.000    0.000    1.500 ^ rst_n (in)
-            0.000    0.000    1.500 ^ _1966_/RN (DFFR_X1)
+1435.422    0.000    0.000    1.500 ^ rst_n (in)
+            0.000    0.000    1.500 ^ _1838_/RN (DFFR_X1)
                               1.500   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      0.100    0.100   clock uncertainty
                      0.000    0.100   clock reconvergence pessimism
-                              0.100 ^ _1966_/CK (DFFR_X1)
+                              0.100 ^ _1838_/CK (DFFR_X1)
                      0.181    0.281   library removal time
                               0.281   data required time
 ---------------------------------------------------------------------------
@@ -111,8 +113,8 @@ Path Type: min
 
 
 Startpoint: rst_n (input port clocked by clk)
-Endpoint: _1967_ (removal check against rising-edge clock clk)
-Path Group: **async_default**
+Endpoint: _1839_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
 Path Type: min
 
      Cap     Slew    Delay     Time   Description
@@ -120,15 +122,15 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      1.500    1.500 ^ input external delay
-2147.158    0.000    0.000    1.500 ^ rst_n (in)
-            0.000    0.000    1.500 ^ _1967_/RN (DFFR_X1)
+1435.422    0.000    0.000    1.500 ^ rst_n (in)
+            0.000    0.000    1.500 ^ _1839_/RN (DFFR_X1)
                               1.500   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
                      0.100    0.100   clock uncertainty
                      0.000    0.100   clock reconvergence pessimism
-                              0.100 ^ _1967_/CK (DFFR_X1)
+                              0.100 ^ _1839_/CK (DFFR_X1)
                      0.181    0.281   library removal time
                               0.281   data required time
 ---------------------------------------------------------------------------
@@ -148,9 +150,9 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
             0.000    0.000    0.000 ^ u_pipe_EX_MEM/_110_/CK (DFFR_X1)
-   1.362    0.006    0.084    0.084 v u_pipe_EX_MEM/_110_/Q (DFFR_X1)
-            0.006    0.000    0.084 v u_pipe_MEM_WB/_105_/D (DFFR_X1)
-                              0.084   data arrival time
+   1.053    0.006    0.083    0.083 v u_pipe_EX_MEM/_110_/Q (DFFR_X1)
+            0.006    0.000    0.083 v u_pipe_MEM_WB/_105_/D (DFFR_X1)
+                              0.083   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
@@ -161,9 +163,9 @@ Path Type: min
                               0.103   data required time
 ---------------------------------------------------------------------------
                               0.103   data required time
-                             -0.084   data arrival time
+                             -0.083   data arrival time
 ---------------------------------------------------------------------------
-                             -0.019   slack (VIOLATED)
+                             -0.020   slack (VIOLATED)
 
 
 Startpoint: u_pipe_EX_MEM/_111_ (rising edge-triggered flip-flop clocked by clk)
@@ -176,9 +178,9 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
             0.000    0.000    0.000 ^ u_pipe_EX_MEM/_111_/CK (DFFR_X1)
-   1.362    0.006    0.084    0.084 v u_pipe_EX_MEM/_111_/Q (DFFR_X1)
-            0.006    0.000    0.084 v u_pipe_MEM_WB/_106_/D (DFFR_X1)
-                              0.084   data arrival time
+   1.053    0.006    0.083    0.083 v u_pipe_EX_MEM/_111_/Q (DFFR_X1)
+            0.006    0.000    0.083 v u_pipe_MEM_WB/_106_/D (DFFR_X1)
+                              0.083   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
@@ -189,9 +191,9 @@ Path Type: min
                               0.103   data required time
 ---------------------------------------------------------------------------
                               0.103   data required time
-                             -0.084   data arrival time
+                             -0.083   data arrival time
 ---------------------------------------------------------------------------
-                             -0.019   slack (VIOLATED)
+                             -0.020   slack (VIOLATED)
 
 
 Startpoint: u_pipe_EX_MEM/_186_ (rising edge-triggered flip-flop clocked by clk)
@@ -204,9 +206,9 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
             0.000    0.000    0.000 ^ u_pipe_EX_MEM/_186_/CK (DFFR_X1)
-   1.362    0.006    0.084    0.084 v u_pipe_EX_MEM/_186_/Q (DFFR_X1)
-            0.006    0.000    0.084 v u_pipe_MEM_WB/_176_/D (DFFR_X1)
-                              0.084   data arrival time
+   1.053    0.006    0.083    0.083 v u_pipe_EX_MEM/_186_/Q (DFFR_X1)
+            0.006    0.000    0.083 v u_pipe_MEM_WB/_176_/D (DFFR_X1)
+                              0.083   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
@@ -217,9 +219,9 @@ Path Type: min
                               0.103   data required time
 ---------------------------------------------------------------------------
                               0.103   data required time
-                             -0.084   data arrival time
+                             -0.083   data arrival time
 ---------------------------------------------------------------------------
-                             -0.019   slack (VIOLATED)
+                             -0.020   slack (VIOLATED)
 
 
 Startpoint: u_pipe_EX_MEM/_187_ (rising edge-triggered flip-flop clocked by clk)
@@ -232,9 +234,9 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
             0.000    0.000    0.000 ^ u_pipe_EX_MEM/_187_/CK (DFFR_X1)
-   1.362    0.006    0.084    0.084 v u_pipe_EX_MEM/_187_/Q (DFFR_X1)
-            0.006    0.000    0.084 v u_pipe_MEM_WB/_177_/D (DFFR_X1)
-                              0.084   data arrival time
+   1.053    0.006    0.083    0.083 v u_pipe_EX_MEM/_187_/Q (DFFR_X1)
+            0.006    0.000    0.083 v u_pipe_MEM_WB/_177_/D (DFFR_X1)
+                              0.083   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
@@ -245,9 +247,9 @@ Path Type: min
                               0.103   data required time
 ---------------------------------------------------------------------------
                               0.103   data required time
-                             -0.084   data arrival time
+                             -0.083   data arrival time
 ---------------------------------------------------------------------------
-                             -0.019   slack (VIOLATED)
+                             -0.020   slack (VIOLATED)
 
 
 Startpoint: u_pipe_EX_MEM/_188_ (rising edge-triggered flip-flop clocked by clk)
@@ -260,9 +262,9 @@ Path Type: min
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
             0.000    0.000    0.000 ^ u_pipe_EX_MEM/_188_/CK (DFFR_X1)
-   1.362    0.006    0.084    0.084 v u_pipe_EX_MEM/_188_/Q (DFFR_X1)
-            0.006    0.000    0.084 v u_pipe_MEM_WB/_178_/D (DFFR_X1)
-                              0.084   data arrival time
+   1.053    0.006    0.083    0.083 v u_pipe_EX_MEM/_188_/Q (DFFR_X1)
+            0.006    0.000    0.083 v u_pipe_MEM_WB/_178_/D (DFFR_X1)
+                              0.083   data arrival time
 
             0.000    0.000    0.000   clock clk (rise edge)
                      0.000    0.000   clock network delay (ideal)
@@ -273,8 +275,8 @@ Path Type: min
                               0.103   data required time
 ---------------------------------------------------------------------------
                               0.103   data required time
-                             -0.084   data arrival time
+                             -0.083   data arrival time
 ---------------------------------------------------------------------------
-                             -0.019   slack (VIOLATED)
+                             -0.020   slack (VIOLATED)
 
 

@@ -1,10 +1,26 @@
 
  /----------------------------------------------------------------------------\
+ |                                                                            |
  |  yosys -- Yosys Open SYnthesis Suite                                       |
- |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
- |  Distributed under an ISC-like license, type "license" to see terms        |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
  \----------------------------------------------------------------------------/
- Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+ Yosys 0.33 (git sha1 2584903a060)
+
 
 -- Executing script file `synth/scripts/synth_prng_45nm.ys' --
 
@@ -419,7 +435,7 @@ Generating RTLIL representation for module `\_90_simplemap_registers'.
 Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
 Generating RTLIL representation for module `\_90_shift_shiftx'.
 Generating RTLIL representation for module `\_90_fa'.
-Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_lcu'.
 Generating RTLIL representation for module `\_90_alu'.
 Generating RTLIL representation for module `\_90_macc'.
 Generating RTLIL representation for module `\_90_alumacc'.
@@ -441,7 +457,7 @@ Using extmapper simplemap for cells of type $sdffe.
 Using extmapper simplemap for cells of type $xor.
 Using extmapper simplemap for cells of type $and.
 No more expansions possible.
-<suppressed ~407 debug messages>
+<suppressed ~405 debug messages>
 
 15. Executing OPT pass (performing simple optimizations).
 
@@ -522,10 +538,82 @@ Optimizing module lfsr_nfsr_top.
 15.9. Finished OPT passes. (There is nothing left to do.)
 
 16. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
   cell DFF_X1 (noninv, pins=4, area=4.52) is a direct match for cell type $_DFF_P_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
   cell DFFR_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN0_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
   cell DFFS_X1 (noninv, pins=5, area=5.32) is a direct match for cell type $_DFF_PN1_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
   cell DFFRS_X1 (noninv, pins=6, area=6.38) is a direct match for cell type $_DFFSR_PNN_.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFRS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFR_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFFS_X2' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X1' - skipping.
+Warning: Found unsupported expression 'SE*SI+D*!SE' in pin attribute of cell 'SDFF_X2' - skipping.
   final dff cell mappings:
     unmapped dff cell: $_DFF_N_
     \DFF_X1 _DFF_P_ (.CK( C), .D( D), .Q( Q), .QN(~Q));
@@ -537,10 +625,6 @@ Optimizing module lfsr_nfsr_top.
     \DFFS_X1 _DFF_PN1_ (.CK( C), .D( D), .Q( Q), .QN(~Q), .SN( R));
     unmapped dff cell: $_DFF_PP0_
     unmapped dff cell: $_DFF_PP1_
-    unmapped dff cell: $_DFFE_NN_
-    unmapped dff cell: $_DFFE_NP_
-    unmapped dff cell: $_DFFE_PN_
-    unmapped dff cell: $_DFFE_PP_
     unmapped dff cell: $_DFFSR_NNN_
     unmapped dff cell: $_DFFSR_NNP_
     unmapped dff cell: $_DFFSR_NPN_
@@ -551,7 +635,6 @@ Optimizing module lfsr_nfsr_top.
     unmapped dff cell: $_DFFSR_PPP_
 
 16.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
-<suppressed ~8 debug messages>
 Mapping DFF cells in module `\DECRYPT':
 Mapping DFF cells in module `\ENCRYPT':
 Mapping DFF cells in module `\KEYSTREAM':
@@ -571,8 +654,8 @@ Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script
 ABC: ABC command line: "source <abc-temp-dir>/abc.script".
 ABC: 
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w /mnt/c/Users/WIN10/Desktop/my projects 1/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib 
-ABC: Parsing finished successfully.  Parsing time =     0.08 sec
+ABC: + read_lib -w /home/jeevan/Desktop/my projects/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.06 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
@@ -618,8 +701,8 @@ ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
-ABC: Library "NangateOpenCellLibrary" from "/mnt/c/Users/WIN10/Desktop/my projects 1/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.12 sec
-ABC: Memory =   11.38 MB. Time =     0.12 sec
+ABC: Library "NangateOpenCellLibrary" from "/home/jeevan/Desktop/my projects/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.09 sec
+ABC: Memory =   11.38 MB. Time =     0.09 sec
 ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
 ABC: + strash 
 ABC: + &get -n 
@@ -651,8 +734,8 @@ Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script
 ABC: ABC command line: "source <abc-temp-dir>/abc.script".
 ABC: 
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w /mnt/c/Users/WIN10/Desktop/my projects 1/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib 
-ABC: Parsing finished successfully.  Parsing time =     0.10 sec
+ABC: + read_lib -w /home/jeevan/Desktop/my projects/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.05 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
@@ -698,8 +781,8 @@ ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
-ABC: Library "NangateOpenCellLibrary" from "/mnt/c/Users/WIN10/Desktop/my projects 1/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.13 sec
-ABC: Memory =   11.38 MB. Time =     0.13 sec
+ABC: Library "NangateOpenCellLibrary" from "/home/jeevan/Desktop/my projects/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.07 sec
+ABC: Memory =   11.38 MB. Time =     0.07 sec
 ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
 ABC: + strash 
 ABC: + &get -n 
@@ -731,8 +814,8 @@ Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script
 ABC: ABC command line: "source <abc-temp-dir>/abc.script".
 ABC: 
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w /mnt/c/Users/WIN10/Desktop/my projects 1/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib 
-ABC: Parsing finished successfully.  Parsing time =     0.08 sec
+ABC: + read_lib -w /home/jeevan/Desktop/my projects/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.05 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
@@ -778,8 +861,8 @@ ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
-ABC: Library "NangateOpenCellLibrary" from "/mnt/c/Users/WIN10/Desktop/my projects 1/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.11 sec
-ABC: Memory =   11.38 MB. Time =     0.11 sec
+ABC: Library "NangateOpenCellLibrary" from "/home/jeevan/Desktop/my projects/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
 ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
 ABC: + strash 
 ABC: + &get -n 
@@ -797,10 +880,10 @@ ABC: + &put
 ABC: + write_blif <abc-temp-dir>/output.blif 
 
 17.3.2. Re-integrating ABC results.
+ABC RESULTS:           XOR2_X1 cells:       24
 ABC RESULTS:          NAND2_X1 cells:       80
 ABC RESULTS:          NAND3_X1 cells:        8
-ABC RESULTS:          XNOR2_X1 cells:      180
-ABC RESULTS:           XOR2_X1 cells:       52
+ABC RESULTS:          XNOR2_X1 cells:      208
 ABC RESULTS:        internal signals:      304
 ABC RESULTS:           input signals:      172
 ABC RESULTS:          output signals:       24
@@ -814,8 +897,8 @@ Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script
 ABC: ABC command line: "source <abc-temp-dir>/abc.script".
 ABC: 
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w /mnt/c/Users/WIN10/Desktop/my projects 1/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib 
-ABC: Parsing finished successfully.  Parsing time =     0.10 sec
+ABC: + read_lib -w /home/jeevan/Desktop/my projects/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.05 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
@@ -861,8 +944,8 @@ ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
-ABC: Library "NangateOpenCellLibrary" from "/mnt/c/Users/WIN10/Desktop/my projects 1/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.12 sec
-ABC: Memory =   11.38 MB. Time =     0.12 sec
+ABC: Library "NangateOpenCellLibrary" from "/home/jeevan/Desktop/my projects/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.08 sec
+ABC: Memory =   11.38 MB. Time =     0.08 sec
 ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
 ABC: + strash 
 ABC: + &get -n 
@@ -880,10 +963,9 @@ ABC: + &put
 ABC: + write_blif <abc-temp-dir>/output.blif 
 
 17.4.2. Re-integrating ABC results.
-ABC RESULTS:         AOI211_X1 cells:       64
-ABC RESULTS:            INV_X1 cells:       64
-ABC RESULTS:           MUX2_X1 cells:       64
-ABC RESULTS:           NOR2_X1 cells:       64
+ABC RESULTS:            INV_X1 cells:        1
+ABC RESULTS:           AND2_X1 cells:       64
+ABC RESULTS:           MUX2_X1 cells:      128
 ABC RESULTS:            OR2_X1 cells:       64
 ABC RESULTS:        internal signals:      130
 ABC RESULTS:           input signals:      258
@@ -898,8 +980,8 @@ Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script
 ABC: ABC command line: "source <abc-temp-dir>/abc.script".
 ABC: 
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w /mnt/c/Users/WIN10/Desktop/my projects 1/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib 
-ABC: Parsing finished successfully.  Parsing time =     0.44 sec
+ABC: + read_lib -w /home/jeevan/Desktop/my projects/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.05 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "ANTENNA_X1" due to dont_use attribute.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X1" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "CLKGATETST_X2" without logic function.
@@ -945,8 +1027,8 @@ ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X8".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF_X16".
 ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV_X1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "TLAT_X1".
-ABC: Library "NangateOpenCellLibrary" from "/mnt/c/Users/WIN10/Desktop/my projects 1/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.50 sec
-ABC: Memory =   11.38 MB. Time =     0.50 sec
+ABC: Library "NangateOpenCellLibrary" from "/home/jeevan/Desktop/my projects/RV32IM-SEC/synth/lib/NangateOpenCellLibrary_typical.lib" has 90 cells (35 skipped: 21 seq; 6 tri-state; 8 no func; 10 dont_use).  Time =     0.07 sec
+ABC: Memory =   11.38 MB. Time =     0.07 sec
 ABC: Warning: Detected 2 multi-output gates (for example, "FA_X1").
 ABC: + strash 
 ABC: + &get -n 
@@ -964,11 +1046,10 @@ ABC: + &put
 ABC: + write_blif <abc-temp-dir>/output.blif 
 
 17.5.2. Re-integrating ABC results.
-ABC RESULTS:         AOI211_X1 cells:       64
-ABC RESULTS:            INV_X1 cells:       64
-ABC RESULTS:           MUX2_X1 cells:       64
-ABC RESULTS:           NOR2_X1 cells:       64
+ABC RESULTS:            INV_X1 cells:        1
 ABC RESULTS:            OR2_X1 cells:       64
+ABC RESULTS:           MUX2_X1 cells:      128
+ABC RESULTS:           AND2_X1 cells:       64
 ABC RESULTS:        internal signals:      130
 ABC RESULTS:           input signals:      258
 ABC RESULTS:          output signals:      128
@@ -997,8 +1078,6 @@ Removed 0 unused cells and 1606 unused wires.
    Number of wire bits:             24
    Number of public wires:           3
    Number of public wire bits:      24
-   Number of ports:                  3
-   Number of port bits:             24
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
@@ -1006,7 +1085,6 @@ Removed 0 unused cells and 1606 unused wires.
      XOR2_X1                         8
 
    Chip area for module '\DECRYPT': 12.768000
-     of which used for sequential elements: 0.000000 (0.00%)
 
 === ENCRYPT ===
 
@@ -1014,8 +1092,6 @@ Removed 0 unused cells and 1606 unused wires.
    Number of wire bits:             24
    Number of public wires:           3
    Number of public wire bits:      24
-   Number of ports:                  3
-   Number of port bits:             24
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
@@ -1023,7 +1099,6 @@ Removed 0 unused cells and 1606 unused wires.
      XOR2_X1                         8
 
    Chip area for module '\ENCRYPT': 12.768000
-     of which used for sequential elements: 0.000000 (0.00%)
 
 === KEYSTREAM ===
 
@@ -1031,63 +1106,52 @@ Removed 0 unused cells and 1606 unused wires.
    Number of wire bits:            816
    Number of public wires:           5
    Number of public wire bits:     520
-   Number of ports:                  5
-   Number of port bits:            520
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
    Number of cells:                320
      NAND2_X1                       80
      NAND3_X1                        8
-     XNOR2_X1                      180
-     XOR2_X1                        52
+     XNOR2_X1                      208
+     XOR2_X1                        24
 
    Chip area for module '\KEYSTREAM': 442.624000
-     of which used for sequential elements: 0.000000 (0.00%)
 
 === LFSR ===
 
-   Number of wires:                453
-   Number of wire bits:            707
+   Number of wires:                390
+   Number of wire bits:            644
    Number of public wires:           5
    Number of public wire bits:     259
-   Number of ports:                  5
-   Number of port bits:            259
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:                448
-     AOI211_X1                      64
+   Number of cells:                385
+     AND2_X1                        64
      DFF_X1                        128
-     INV_X1                         64
-     MUX2_X1                        64
-     NOR2_X1                        64
+     INV_X1                          1
+     MUX2_X1                       128
      OR2_X1                         64
 
-   Chip area for module '\LFSR': 936.320000
-     of which used for sequential elements: 578.816000 (61.82%)
+   Chip area for module '\LFSR': 953.876000
 
 === NFSR ===
 
-   Number of wires:                453
-   Number of wire bits:            707
+   Number of wires:                390
+   Number of wire bits:            644
    Number of public wires:           5
    Number of public wire bits:     259
-   Number of ports:                  5
-   Number of port bits:            259
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:                448
-     AOI211_X1                      64
+   Number of cells:                385
+     AND2_X1                        64
      DFF_X1                        128
-     INV_X1                         64
-     MUX2_X1                        64
-     NOR2_X1                        64
+     INV_X1                          1
+     MUX2_X1                       128
      OR2_X1                         64
 
-   Chip area for module '\NFSR': 936.320000
-     of which used for sequential elements: 578.816000 (61.82%)
+   Chip area for module '\NFSR': 953.876000
 
 === lfsr_nfsr_top ===
 
@@ -1095,8 +1159,6 @@ Removed 0 unused cells and 1606 unused wires.
    Number of wire bits:            547
    Number of public wires:          11
    Number of public wire bits:     547
-   Number of ports:                  6
-   Number of port bits:             27
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
@@ -1122,29 +1184,25 @@ Removed 0 unused cells and 1606 unused wires.
      LFSR                            1
      NFSR                            1
 
-   Number of wires:               1224
-   Number of wire bits:           2825
+   Number of wires:               1098
+   Number of wire bits:           2699
    Number of public wires:          32
    Number of public wire bits:    1633
-   Number of ports:                 27
-   Number of port bits:           1113
    Number of memories:               0
    Number of memory bits:            0
    Number of processes:              0
-   Number of cells:               1232
-     AOI211_X1                     128
+   Number of cells:               1106
+     AND2_X1                       128
      DFF_X1                        256
-     INV_X1                        128
-     MUX2_X1                       128
+     INV_X1                          2
+     MUX2_X1                       256
      NAND2_X1                       80
      NAND3_X1                        8
-     NOR2_X1                       128
      OR2_X1                        128
-     XNOR2_X1                      180
-     XOR2_X1                        68
+     XNOR2_X1                      208
+     XOR2_X1                        40
 
-   Chip area for top module '\lfsr_nfsr_top': 2340.800000
-     of which used for sequential elements: 578.816000 (24.73%)
+   Chip area for top module '\lfsr_nfsr_top': 2375.912000
 
 20. Executing Verilog backend.
 Dumping module `\DECRYPT'.
@@ -1154,6 +1212,7 @@ Dumping module `\LFSR'.
 Dumping module `\NFSR'.
 Dumping module `\lfsr_nfsr_top'.
 
-End of script. Logfile hash: 1100309fe7, CPU: user 0.41s system 0.10s, MEM: 35.28 MB peak
-Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
-Time spent: 71% 1x abc (1 sec), 6% 1x stat (0 sec), ...
+Warnings: 8 unique messages, 72 total
+End of script. Logfile hash: 8f2fa5e251, CPU: user 0.81s system 0.02s, MEM: 30.80 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 59% 1x abc (1 sec), 7% 9x opt_clean (0 sec), ...

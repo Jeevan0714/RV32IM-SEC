@@ -231,6 +231,7 @@ assign EX_alu_B = EX_alu_src ? EX_imm_ext : EX_rs2_fwd;
 
 alu_control u_aluctrl (
     .alu_op  (EX_alu_op),
+    .alu_src (EX_alu_src),
     .funct3  (EX_funct3),
     .funct7_5(EX_funct7_5),
     .alu_ctrl(EX_alu_ctrl)
